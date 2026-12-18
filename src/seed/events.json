@@ -1,0 +1,95 @@
+[
+  {
+    "title": "Housing Project for Jahangir Karigor",
+    "slug": "housing-project-for-jahangir-karigor",
+    "description": "Housing Project for Jahangir Karigor",
+    "content": "<p>Jahangir Karigor lives in a tin shaded house, where wafer falls through the roof during rainy season and has poor insulation from cold and hot weather</p>",
+    "date": "2026-08-31",
+    "location": "Maniknagar, Ishwardi, Pabna, Bangladesh",
+    "map_url": "",
+    "latitude": 0,
+    "longitude": 0,
+    "images": [],
+    "published": true,
+    "updated_at": "2026-06-04T21:27:53.751Z",
+    "id": "d73f47d9-b008-4b71-81c9-4fad11d6cc0a",
+    "created_at": "2026-06-04T21:27:54.043Z"
+  },
+  {
+    "title": "Housing for Yunus Ali",
+    "slug": "housing-for-yunus-ali",
+    "description": "Housing project for Yunus Ali's widowed wife",
+    "content": "<p>Housing project for Yunus Ali's widowed wife.&nbsp;Currently she lives in a broken tin shaded house, where water falls through the roof during rainy season</p>",
+    "date": "2026-07-31",
+    "location": "Joynagar, Ishwardi, Pabna, Bangladesh",
+    "map_url": "",
+    "latitude": 0,
+    "longitude": 0,
+    "images": [
+      "/img/events/opt_1780608111382_9beead6b-a49b-4f3d-aca2-e57278b68c0e.webp",
+      "/img/events/opt_1780608111853_b88f7559-8f17-42b4-8343-1592645fb765.webp",
+      "/img/events/opt_1780608112254_e87a8d26-259c-46fe-975b-955e5bca1521.webp"
+    ],
+    "published": true,
+    "updated_at": "2026-06-04T21:22:05.254Z",
+    "id": "a4972f46-5b32-4861-8440-062a799e4d28",
+    "created_at": "2026-06-04T21:21:55.815Z"
+  },
+  {
+    "title": "Housing Project for Sujon Malitha",
+    "slug": "housing-project-for-sujon-malitha",
+    "description": "Housing Project for Sujon Malitha",
+    "content": "<p>Sujon Malitha lives in a tin shaded house, where wafer falls through the roof during rainy season and has poor insulation from cold and hot weather</p>",
+    "date": "2026-06-30",
+    "location": "Joynagar, Ishwardi, Pabna, Bangladesh",
+    "map_url": "",
+    "latitude": 0,
+    "longitude": 0,
+    "images": [
+      "/img/events/opt_1780608367790_66d04a84-26fd-4574-9cd3-394147d00a39.webp",
+      "/img/events/opt_1780608368190_83553968-4842-43f8-94b6-f9835bf7eddd.webp"
+    ],
+    "published": true,
+    "updated_at": "2026-06-04T21:26:19.918Z",
+    "id": "d352c9a3-bab6-4535-81e1-08e5a7b341a9",
+    "created_at": "2026-06-04T21:26:20.197Z"
+  },
+  {
+    "title": "Self Reliance - Auto Rikshaw",
+    "slug": "self-reliance-auto-rikshaw",
+    "description": "Provide auto rikshaw to Aminul Islam as part of self reliance program. ",
+    "content": "<p>Provide electric rikshaw to Aminul Islam as part of self reliance program.&nbsp;</p><p><br></p><p>https://www.facebook.com/reel/1023254043420443</p>",
+    "date": "2026-05-29",
+    "location": "Joynagar, Ishwardi, Pabna, Bangladesh",
+    "map_url": "",
+    "latitude": 0,
+    "longitude": 0,
+    "images": [
+      "/img/events/opt_1780607658246_Screenshot-2026-06-04-141210.webp",
+      "/img/events/opt_1780607663223_Screenshot-2026-06-04-141312.webp"
+    ],
+    "published": true,
+    "updated_at": "2026-06-04T21:28:11.931Z",
+    "id": "6032c0d1-2603-4f7b-915a-6c76201f72c5",
+    "created_at": "2026-06-04T21:16:07.363Z"
+  },
+  {
+    "title": "Self Reliance Project - Rikshaw",
+    "slug": "self-reliance-project-rikshaw",
+    "description": "Provide Battery Rikshaw to Dulal Malitha, Ishwardi, Pabna, Bangladesh",
+    "content": "<p><a href=\"https://www.facebook.com/protidinerishwardi/posts/pfbid0JtFaVVyUpjew3i4jBU9KNgg79a3LjWqmYco4UhL9MRREy1JmbuomiEeDBGCbJ7C8l\" rel=\"noopener noreferrer\" target=\"_blank\">Protidiner Ishwardi</a></p><p><a href=\"https://www.facebook.com/groups/1379133676046875/permalink/1930832830876954/\" rel=\"noopener noreferrer\" target=\"_blank\">Beautiful Ishwardi</a></p><p><a href=\"https://fb.watch/G2A67VT94i/\" rel=\"noopener noreferrer\" target=\"_blank\">Interview</a></p>",
+    "date": "2026-03-24",
+    "location": "Joynagar, Ishwardi, Pabna, Bangladesh",
+    "map_url": "",
+    "latitude": 0,
+    "longitude": 0,
+    "images": [
+      "/img/events/opt_1774376182502_Screenshot-2026-03-24-111505.webp",
+      "/img/events/opt_1774376184481_Screenshot-2026-03-24-111604.webp"
+    ],
+    "published": true,
+    "updated_at": "2026-06-04T21:28:22.881Z",
+    "id": "7a0e6069-df2c-4326-a655-ed17cc645fe5",
+    "created_at": "2026-03-24T18:18:48.601Z"
+  }
+]
